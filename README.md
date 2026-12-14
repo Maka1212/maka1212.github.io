@@ -1,6 +1,6 @@
 # PWA Info
 **Ссылка на Live-сайт:**
-https://maka1212.github.io/PWA-site/
+https://maka1212.github.io
 
 ---
 ## О проекте
